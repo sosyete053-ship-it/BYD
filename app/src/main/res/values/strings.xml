@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">BYD Connect</string>
+    <string name="nav_cockpit">Kokpit</string>
+    <string name="nav_map">Harita</string>
+    <string name="nav_media">Drive Media</string>
+    <string name="nav_phone">Telefon &amp; BT</string>
+    <string name="nav_vehicle">BYD Araç</string>
+    <string name="nav_assistant">AI Asistan</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="open_in_google_maps">Google Maps\'te Aç</string>
+    <string name="sim_badge">SİMÜLASYON</string>
+    <string name="live_badge">CANLI</string>
+    <string name="offline_notice">İnternet bağlantısı yok — çevrimdışı modda sınırlı veriler gösteriliyor.</string>
+    <string name="driving_lock_notice">Sürüş güvenliği: Video oynatma yalnızca araç dururken etkindir.</string>
+    <string name="missing_maps_key_title">Google Maps API Anahtarı Yapılandırılmadı</string>
+    <string name="missing_maps_key_desc">Google Maps SDK, Places API ve Routes API için AI Studio Secrets panelinden MAPS_API_KEY tanımlanmalı ve Google Cloud faturalandırması etkin olmalıdır. Anahtarsız gerçek harita için OpenStreetMap motorunu kullanabilirsiniz.</string>
+    <string name="desc_ai_mic">BYD AI sesli asistanı başlat</string>
+    <string name="desc_app_menu">Uygulama menüsünü aç</string>
+    <string name="desc_play_pause">Oynat veya duraklat</string>
+    <string name="desc_next_track">Sonraki parça veya istasyon</string>
+    <string name="desc_prev_track">Önceki parça veya istasyon</string>
+    <string name="desc_read_aloud">Bildirimi sesli oku</string>
+</resources>

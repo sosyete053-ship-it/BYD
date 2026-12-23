@@ -1,0 +1,6 @@
+{
+  "name": "BYD Connect",
+  "description": "2025 BYD Seal U DM-i için kırmızı 3D tasarımlı, 360° dönen araç modelli, Telefon/YOLDAŞ/Watch 7 uyumlu akıllı kokpit, navigasyon, medya ve Türkçe AI asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
